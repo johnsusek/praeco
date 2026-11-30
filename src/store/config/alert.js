@@ -387,6 +387,14 @@ function initialState() {
     smseagleDuration: '',
     smseagleVoiceId: '',
 
+    /* SMSTunnel */
+    smsTunnelApiKey: '',
+    smsTunnelTo: '',
+    smsTunnelDeviceId: '',
+    smsTunnelProxy: '',
+    smsTunnelTimeout: 10,
+    smsTunnelMaxLength: 1600,
+
     /* ServiceNow */
     serviceNowUsername: '',
     serviceNowPassword: '',
@@ -2288,6 +2296,31 @@ export default {
 
     UPDATE_SMSEAGLE_VOICE_ID(state, smseagleVoiceId) {
       state.smseagleVoiceId = smseagleVoiceId;
+    },
+
+    /* SMSTunnel */
+    UPDATE_SMSTUNNEL_API_KEY(state, smsTunnelApiKey) {
+      state.smsTunnelApiKey = smsTunnelApiKey;
+    },
+
+    UPDATE_SMSTUNNEL_TO(state, smstunnelTo) {
+      state.smstunnelTo = smstunnelTo;
+    },
+
+    UPDATE_SMSTUNNEL_DEVICE_ID(state, smstunnelDeviceId) {
+      state.smstunnelDeviceId = smstunnelDeviceId;
+    },
+
+    UPDATE_SMSTUNNELPROXY(state, smstunnelProxy) {
+      state.smstunnelProxy = smstunnelProxy;
+    },
+
+    UPDATE_SMSTUNNELTIMEOUT(state, smstunnelTimeout) {
+      state.smstunnelTimeout = smstunnelTimeout;
+    },
+
+    UPDATE_SMSTUNNEL_MAX_LENGTH(state, smstunnelMaxLength) {
+      state.smstunnelMaxLength = smstunnelMaxLength;
     },
 
     /* Stomp */

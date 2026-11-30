@@ -86,6 +86,7 @@ import ConfigAlertPagerTree from '@/components/config/alert/ConfigAlertPagerTree
 import ConfigAlertRocketChat from '@/components/config/alert/ConfigAlertRocketChat.vue';
 import ConfigAlertServiceNow from '@/components/config/alert/ConfigAlertServiceNow.vue';
 import ConfigAlertSlack from '@/components/config/alert/ConfigAlertSlack.vue';
+import ConfigAlertSmsTunnel from '@/components/config/alert/ConfigAlertSmsTunnel.vue';
 import ConfigAlertSmsEagle from '@/components/config/alert/ConfigAlertSmsEagle.vue';
 import ConfigAlertStomp from '@/components/config/alert/ConfigAlertStomp.vue';
 import ConfigAlertTencentSms from '@/components/config/alert/ConfigAlertTencentSms.vue';
@@ -218,6 +219,7 @@ function startApp(config) {
   app.component('ConfigAlertRocketChat', ConfigAlertRocketChat);
   app.component('ConfigAlertServiceNow', ConfigAlertServiceNow);
   app.component('ConfigAlertSlack', ConfigAlertSlack);
+  app.component('ConfigAlertSmsTunnel', ConfigAlertSmsTunnel);
   app.component('ConfigAlertSmsEagle', ConfigAlertSmsEagle);
   app.component('ConfigAlertStomp', ConfigAlertStomp);
   app.component('ConfigAlertTencentSms', ConfigAlertTencentSms);

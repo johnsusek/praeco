@@ -224,6 +224,9 @@
         <el-checkbox id="destinationsmseagle" value="smseagle" border>
           SMSEagle
         </el-checkbox>
+        <el-checkbox id="destinationsmstunnel" value="smstunnel" border>
+          SMSTunnel
+        </el-checkbox>
       </el-checkbox-group>
     </el-form-item>
 
@@ -254,6 +257,7 @@
           || alert.includes('servicenow')
           || alert.includes('ses')
           || alert.includes('slack')
+          || alert.includes('smstunnel')
           || alert.includes('smseagle')
           || alert.includes('sns')
           || alert.includes('sqs')
@@ -610,6 +614,14 @@
         </template>
         <ConfigAlertSmsEagle ref="smseagle" :view-only="viewOnly" />
       </el-tab-pane>
+
+      <!-- SMSTunnel -->
+      <el-tab-pane v-if="alert.includes('smstunnel')" name="smstunnel">
+        <template #label>
+          SMSTunnel
+        </template>
+        <ConfigAlertSmsTunnel ref="smstunnel" :view-only="viewOnly" />
+      </el-tab-pane>
     </el-tabs>
   </el-form>
 </template>
@@ -649,6 +661,7 @@ import ConfigAlertPagerTree from './ConfigAlertPagerTree.vue';
 import ConfigAlertRocketChat from './ConfigAlertRocketChat.vue';
 import ConfigAlertServiceNow from './ConfigAlertServiceNow.vue';
 import ConfigAlertSlack from './ConfigAlertSlack.vue';
+import ConfigAlertSmsTunnel from './ConfigAlertSmsTunnel.vue';
 import ConfigAlertSmsEagle from './ConfigAlertSmsEagle.vue';
 import ConfigAlertStomp from './ConfigAlertStomp.vue';
 import ConfigAlertTencentSms from './ConfigAlertTencentSms.vue';
@@ -775,6 +788,7 @@ export default {
     ConfigAlertRocketChat,
     ConfigAlertServiceNow,
     ConfigAlertSlack,
+    ConfigAlertSmsTunnel,
     ConfigAlertSmsEagle,
     ConfigAlertStomp,
     ConfigAlertTencentSms,

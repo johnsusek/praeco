@@ -1205,6 +1205,14 @@ export default {
         commit('alert/UPDATE_SMSEAGLE_DURATION', config.smseagle_duration);
         commit('alert/UPDATE_SMSEAGLE_VOICE_ID', config.smseagle_voice_id);
 
+        /* SMSTunnel */
+        commit('alert/UPDATE_SMSTUNNEL_API_KEY', config.smstunnel_api_key);
+        commit('alert/UPDATE_SMSTUNNEL_TO', config.smstunnel_to);
+        commit('alert/UPDATE_SMSTUNNEL_DEVICE_ID', config.smstunnel_device_id);
+        commit('alert/UPDATE_SMSTUNNELPROXY', config.smstunnel_proxy);
+        commit('alert/UPDATE_SMSTUNNELTIMEOUT', config.smstunnel_timeout);
+        commit('alert/UPDATE_SMSTUNNEL_MAX_LENGTH', config.smstunnel_max_length);
+
         /* MS Power Automate */
         if (typeof (config.ms_power_automate_webhook_url) === 'string') {
           let tmpMsPowerAutomateWebhookUrl = [];
@@ -2089,6 +2097,36 @@ export default {
 
       if (state.alert.smseagleVoiceId) {
         config.smseagle_voice_id = state.alert.smseagleVoiceId;
+      }
+
+      return config;
+    },
+
+    smstunnel(state) {
+      let config = {};
+
+      if (state.alert.smsTunnelApiKey) {
+        config.smstunnel_api_key = state.alert.smsTunnelApiKey;
+      }
+
+      if (state.alert.smstunnelTo) {
+        config.smstunnel_to = state.alert.smstunnelTo;
+      }
+
+      if (state.alert.smstunnelDeviceId) {
+        config.smstunnel_device_id = state.alert.smstunnelDeviceId;
+      }
+
+      if (state.alert.smstunnelProxy) {
+        config.smstunnel_proxy = state.alert.smstunnelProxy;
+      }
+
+      if (state.alert.smstunnelTimeout) {
+        config.smstunnel_timeout = state.alert.smstunnelTimeout;
+      }
+
+      if (state.alert.smstunnelMaxLength) {
+        config.smstunnel_max_length = state.alert.smstunnelMaxLength;
       }
 
       return config;
@@ -3638,6 +3676,10 @@ export default {
         config = { ...config, ...getters.smseagle };
       }
 
+      if (state.alert.alert.includes('smstunnel')) {
+        config = { ...config, ...getters.smstunnel };
+      }
+
       if (state.alert.alert.includes('sns')) {
         config = { ...config, ...getters.sns };
       }
@@ -3698,6 +3740,7 @@ export default {
         || state.alert.alert.includes('sqs')
         || state.alert.alert.includes('slack')
         || state.alert.alert.includes('smseagle')
+        || state.alert.alert.includes('smstunnel')
         || state.alert.alert.includes('sns')
         || state.alert.alert.includes('stomp')
         || state.alert.alert.includes('telegram')

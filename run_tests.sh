@@ -67,6 +67,7 @@ npx vitest run tests/unit/specs/alert/ConfigYamlSmsEagle001.spec.js &&
 npx vitest run tests/unit/specs/alert/ConfigYamlSmsEagle002.spec.js &&
 npx vitest run tests/unit/specs/alert/ConfigYamlSmsEagle003.spec.js &&
 npx vitest run tests/unit/specs/alert/ConfigYamlSmsEagle004.spec.js &&
+npx vitest run tests/unit/specs/alert/ConfigYamlSmstunnel.spec.js &&
 npx vitest run tests/unit/specs/alert/ConfigYamlSns.spec.js &&
 npx vitest run tests/unit/specs/alert/ConfigYamlSnsProfile.spec.js &&
 npx vitest run tests/unit/specs/alert/ConfigYamlStomp.spec.js &&
