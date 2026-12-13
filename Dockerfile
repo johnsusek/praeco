@@ -1,4 +1,4 @@
-FROM node:24.23.0-bookworm AS base
+FROM node:24.24.0-bookworm AS base
 
 RUN apt update -qqy && \
     apt upgrade -qqy && \
