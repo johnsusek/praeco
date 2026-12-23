@@ -7,14 +7,14 @@ This document describes the completed migration from Vue CLI's Mocha/Chai testin
 ### Dependencies Removed
 - `@vue/cli-service` and all Vue CLI plugins
 - `mocha` → replaced with `vitest`
-- `nyc` → replaced with `c8` (vitest's coverage provider)
+- `nyc` → replaced with `@vitest/coverage-v8` (vitest's coverage provider)
 - `@babel/register` → vitest handles transpilation natively
 - `babel-plugin-istanbul` and `coverage-istanbul-loader` → vitest coverage
 - `jsdom-global` → vitest uses jsdom natively
 
 ### Dependencies Added
 - `vitest` - Modern test runner with Vite integration
-- `c8` - Modern coverage provider
+- `@vitest/coverage-v8` - Modern coverage provider
 - `@vitest/ui` - Optional test UI for development
 
 ### Test Scripts Updated
@@ -33,7 +33,7 @@ Dedicated Vitest configuration with:
 - JSDOM environment for browser APIs
 - Vue component support via existing setup
 - Path aliases (`@` -> `src`)
-- Coverage configuration with c8
+- Coverage configuration with the v8 provider
 
 ### Test Setup Migration
 - Updated `tests/unit/setup.js` to work with Vitest globals

@@ -18,7 +18,7 @@ export default defineConfig({
     include: ['tests/unit/specs/**/*.spec.js'],
 
     coverage: {
-      provider: 'c8',
+      provider: 'v8',
       reporter: ['text', 'lcov', 'html'],
       include: ['src/**/*.{js,vue}'],
       exclude: [
