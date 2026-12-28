@@ -827,6 +827,12 @@ export default {
             trigger: ['change', 'blur']
           }
         ],
+        discordEmbedIconUrl: [
+          {
+            validator: validateUrl,
+            trigger: ['change', 'blur']
+          }
+        ],
         gitterWebhookUrl: [
           {
             validator: validateUrl,
